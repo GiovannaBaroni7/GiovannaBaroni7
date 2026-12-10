@@ -21,7 +21,7 @@ I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passiona
 ## Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,mysql,dotnet,git,github,vscode" />
 </p>
 
 ## Let's Connect!
@@ -30,7 +30,7 @@ I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passiona
   <a href="https://github.com/GiovannaBaroni7">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/giovanna-gouveia-baroni/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
