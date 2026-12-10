@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hello World! 👋
 
-<!--
-**GiovannaBaroni7/GiovannaBaroni7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=9B72CF&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Giovanna+Baroni!;ADS+Student;Aspiring+Software+Developer;Always+learning+something+new!" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passionate about software development and creative problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+🎓 Currently studying **Systems Analysis and Development** at Universidade Positivo.
+
+💻 Technical degree in **Systems Development**.
+
+🚀 Interested in Web Development, Software Engineering and Artificial Intelligence.
+
+🌱 Always looking to learn new technologies, improve my skills and turn ideas into practical solutions.
+
+✨ I started exploring the world of technology at 14 and haven't stopped since!
+
+## Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,git,github,vscode" />
+</p>
+
+## Let's Connect!
+
+<p align="left">
+  <a href="https://github.com/GiovannaBaroni7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
