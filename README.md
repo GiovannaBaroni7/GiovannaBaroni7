@@ -20,10 +20,10 @@ I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passiona
 
 ## Portfolio
 
-<a href= "https://giovanna-baroni-portifolio.netlify.app/">
-  <img scr="<img width="1399" height="50px" alt="image" src="https://github.com/user-attachments/assets/5e3206cd-5d7c-46f3-ac99-e38fad2cf2d5" />
+⭐ <a href= "https://giovanna-baroni-portifolio.netlify.app/">
+  <img scr="<img width="640" height="640" alt="estrelinha" src="https://github.com/user-attachments/assets/a189eb4f-34a1-457f-abb9-5f972ab8c330" />
   
-</a> 
+</a> ⭐
 
 ## Technologies & Tools
 
