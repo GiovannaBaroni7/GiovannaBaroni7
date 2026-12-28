@@ -22,6 +22,15 @@ I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passiona
 <div style= "justify-content='center'">
 <a href= "https://giovanna-baroni-portifolio.netlify.app/">
   <img scr="<img width="80" height="80" alt="estrelinha" src="https://github.com/user-attachments/assets/a189eb4f-34a1-457f-abb9-5f972ab8c330" /> 
+  <p style=".logo {
+    font-family: Merriweather, serif;
+    font-weight: 900;
+    font-size: 1.15rem;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}">Giovanna Baroni</p>
 </a> 
 </div>
 
