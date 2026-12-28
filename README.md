@@ -1,7 +1,7 @@
 # Hello World! 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=9B72CF&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Giovanna+Baroni!;ADS+Student;Aspiring+Software+Developer;Always+learning+something+new!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=ff177f&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Giovanna+Baroni!;ADS+Student;Aspiring+Software+Developer;Always+learning+something+new!" alt="Typing SVG" />
 </p>
 
 I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passionate about software development and creative problem-solving.
