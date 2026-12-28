@@ -19,7 +19,6 @@ I'm Giovanna, a 19-year-old technology enthusiast from Brazil 🇧🇷, passiona
 ✨ I started exploring the world of technology at 14 and haven't stopped since!
 
 ## Portfolio
-## Portfolio
 
 <p align="center">
   <a href="https://giovanna-baroni-portifolio.netlify.app/">
